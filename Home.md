@@ -9,3 +9,5 @@ You can write documents of sanic-based api server with the follwing elements.
 - model
   - To define a 'model' class.
   - Combine 'doc.Type' instance with the class.
+
+You can view your documents at 'localhost:port/swagger/'.
