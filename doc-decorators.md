@@ -112,14 +112,14 @@ def get(request, item_id: int):
     ...
 ```
 
-## response
+## responses
 - ステータスコードと返却値のペアを定義することができる
 - producesデコレータを利用すると200の場合についてはそちらで記載することが可能
-  - 統一性の観点からはproducesを利用せず、responseを利用して200の場合も明示的に記載するのが個人的にはおすすめ。
+  - 統一性の観点からはproducesを利用せず、responsesを利用して200の場合も明示的に記載するのが個人的にはおすすめ。
     - ただし本家のsanic-openapiではまだ未実装機能（次期バージョンのPRには含まれている）のため、あえて推奨はしません。
 ### definition
 ```python
-@doc.response(
+@doc.responses(
     status_code,
     model,
     description=None,
@@ -128,9 +128,9 @@ def get(request, item_id: int):
 ```
 ### example
 ```python
-@doc.response(200, ItemModel, description="item you want to get.")
-@doc.response(400, {"message": str}, description="request json may be invalid.")
-@doc.response(404, {"message": str}, description="no resource found on database.")
+@doc.responses(200, ItemModel, description="item you want to get.")
+@doc.responses(400, {"message": str}, description="request json may be invalid.")
+@doc.responses(404, {"message": str}, description="no resource found on database.")
 def get(request):
     ...
 ```
