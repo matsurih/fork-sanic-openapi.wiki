@@ -2,12 +2,5 @@
 
 ref. https://github.com/channelcat/sanic-openapi/
 
-You can write documents of sanic-based api server with the follwing elements.
-- doc
-  - To describe a document about 'method'.
-  - Add '@doc' decorator to the method.
-- model
-  - To define a 'model' class.
-  - Combine 'doc.Type' instance with the class.
-
-You can view your documents at 'localhost:port/swagger/'.
+本ライブラリを利用してSanic-basedなAPIサーバーのドキュメンテーションを行うことができます。
+機能としては主にメソッドに関する記述を行う@docデコレータと、モデルに関する記述を行うdoc.Typeが存在します
